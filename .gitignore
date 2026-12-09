@@ -221,3 +221,5 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+# Databricks pipeline objects can't be stored in Git (pipeline settings go into a bundle in Step 8)
+*.dbpipeline.json
